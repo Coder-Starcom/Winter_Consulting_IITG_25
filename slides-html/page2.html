@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Problem Diagnosis</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .slide-container {
+        width: 1280px;
+        /* height: 720px; */
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      .header-bar {
+        background-color: #0f2c58;
+        height: 8px;
+        width: 100%;
+      }
+      .section-card {
+        background-color: white;
+        border-left-width: 4px;
+        transition: all 0.3s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      .bullet-point {
+        position: relative;
+        padding-left: 18px;
+        margin-bottom: 10px;
+        line-height: 1.5;
+        color: #374151;
+        font-size: 0.95rem;
+      }
+      .bullet-point::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: #6b7280; /* Neutral gray for standard bullets */
+        font-weight: bold;
+      }
+      .highlight-bullet::before {
+        color: #0f2c58; /* Brand color for emphasis */
+      }
+      .bg-pattern {
+        background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <!-- Top Decorator -->
+      <div class="header-bar"></div>
+      <!-- Header Section -->
+      <div class="px-12 pt-10 pb-4">
+        <h1
+          class="font-serif text-3xl text-gray-900 font-semibold leading-tight pr-16"
+          style="font-family: 'Lora', serif; color: #0f2c58"
+        >
+          Fuel Price Volatility Is the Trigger — Structural Network Economics
+          Are the Root Cause
+        </h1>
+        <div class="flex items-center mt-3 space-x-2">
+          <span
+            class="px-3 py-1 bg-gray-100 text-gray-600 text-xs font-bold uppercase tracking-wider rounded"
+            >Problem Diagnosis</span
+          >
+          <span class="text-gray-400 text-sm">|</span>
+          <p class="text-gray-500 text-sm italic">
+            Analysis of cost drivers vs. structural viability
+          </p>
+        </div>
+      </div>
+      <!-- Main Content Grid -->
+      <div class="flex-1 px-12 pb-12 pt-4">
+        <div class="grid grid-cols-2 grid-rows-2 gap-x-8 gap-y-6 h-full">
+          <!-- Quadrant 1: Immediate Impact (The Trigger) -->
+          <div
+            class="section-card border-red-500 bg-red-50 bg-opacity-30 p-6 rounded-r-lg shadow-sm"
+          >
+            <div class="flex items-center mb-4 border-b border-red-200 pb-2">
+              <div
+                class="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center mr-3 text-red-600"
+              >
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h2 class="text-lg font-bold text-gray-800">
+                Immediate Impact of Fuel Shock
+              </h2>
+            </div>
+            <div class="flex-1">
+              <p class="bullet-point highlight-bullet">
+                ATF is the airline’s
+                <span class="font-semibold text-gray-900"
+                  >largest variable cost</span
+                >, driving sharp per-seat cost escalation.
+              </p>
+              <p class="bullet-point highlight-bullet">
+                Thin-margin regional routes quickly turned
+                <span class="font-semibold text-red-700">loss-making</span>.
+              </p>
+              <p class="bullet-point highlight-bullet">
+                Fare increases triggered
+                <span class="font-semibold text-gray-900">demand erosion</span>
+                in price-sensitive Tier-2/3 markets.
+              </p>
+            </div>
+          </div>
+          <!-- Quadrant 2: Why Disproportionate (The Mechanism) -->
+          <div
+            class="section-card border-orange-400 bg-white p-6 shadow-sm rounded-r-lg"
+          >
+            <div class="flex items-center mb-4 border-b border-gray-100 pb-2">
+              <div
+                class="w-8 h-8 rounded-full bg-orange-100 flex items-center justify-center mr-3 text-orange-600"
+              >
+                <i class="fas fa-balance-scale-right"></i>
+              </div>
+              <h2 class="text-lg font-bold text-gray-800">
+                Why the Impact Was Disproportionate
+              </h2>
+            </div>
+            <div class="flex-1">
+              <p class="bullet-point">
+                Several routes were only
+                <span class="font-semibold text-gray-900"
+                  >marginally profitable</span
+                >
+                even at normalized fuel prices.
+              </p>
+              <p class="bullet-point">
+                Cross-subsidization from core routes
+                <span class="font-semibold text-gray-900"
+                  >masked underlying unviability</span
+                >.
+              </p>
+              <p class="bullet-point">
+                Fixed lease and crew costs
+                <span class="font-semibold text-gray-900"
+                  >accelerated cash burn</span
+                >
+                once utilization declined.
+              </p>
+            </div>
+          </div>
+          <!-- Quadrant 3: Structural Red Flags (The Root Cause) -->
+          <div
+            class="section-card border-blue-600 bg-blue-50 bg-opacity-30 p-6 rounded-r-lg shadow-sm"
+          >
+            <div class="flex items-center mb-4 border-b border-blue-200 pb-2">
+              <div
+                class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center mr-3 text-blue-800"
+              >
+                <i class="fas fa-network-wired"></i>
+              </div>
+              <h2 class="text-lg font-bold text-gray-800">
+                Structural Red Flags Identified
+              </h2>
+            </div>
+            <div class="flex-1">
+              <p class="bullet-point highlight-bullet">
+                <span class="font-semibold text-blue-900"
+                  >Breakeven load factors exceed achievable demand</span
+                >
+                on multiple sectors.
+              </p>
+              <p class="bullet-point highlight-bullet">
+                Fleet gauge
+                <span class="font-semibold text-blue-900">mismatched</span> to
+                regional demand density.
+              </p>
+              <p class="bullet-point highlight-bullet">
+                High operating leverage with
+                <span class="font-semibold text-blue-900"
+                  >limited short-term flexibility</span
+                >.
+              </p>
+            </div>
+          </div>
+          <!-- Quadrant 4: Conclusion (The Verdict) -->
+          <div
+            class="section-card border-gray-800 bg-gray-50 p-6 rounded-r-lg shadow-md relative overflow-hidden"
+          >
+            <!-- Background Icon for visual interest -->
+            <i
+              class="fas fa-lightbulb absolute -bottom-6 -right-6 text-8xl text-gray-200 opacity-50"
+            ></i>
+            <div class="relative z-10">
+              <div class="flex items-center mb-4 border-b border-gray-200 pb-2">
+                <div
+                  class="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center mr-3 text-gray-800"
+                >
+                  <i class="fas fa-gavel"></i>
+                </div>
+                <h2 class="text-lg font-bold text-gray-800">Conclusion</h2>
+              </div>
+              <div class="flex-1 pt-2">
+                <div
+                  class="bg-white p-4 rounded border border-gray-200 shadow-sm mb-2"
+                >
+                  <p
+                    class="text-sm font-semibold text-gray-800 uppercase tracking-wide mb-1 text-xs text-gray-500"
+                  >
+                    Observation
+                  </p>
+                  <p class="text-gray-900 font-medium">
+                    Fuel volatility is
+                    <span class="underline decoration-2 decoration-red-400"
+                      >recurring</span
+                    >, not exceptional.
+                  </p>
+                </div>
+                <div class="bg-blue-900 p-4 rounded shadow-sm text-white mt-3">
+                  <p
+                    class="text-xs text-blue-200 font-bold uppercase tracking-wide mb-1"
+                  >
+                    Verdict
+                  </p>
+                  <p class="font-medium text-lg leading-tight">
+                    Without structural change,
+                    <span class="font-bold text-yellow-400"
+                      >profitability will remain unstable</span
+                    >
+                    even if fuel prices moderate.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <div
+        class="absolute bottom-4 left-12 right-12 flex justify-between items-center text-xs text-gray-400 border-t border-gray-200 pt-3"
+      >
+        <div class="flex items-center">
+          <p>MOHAMMAD SAAD ANSARI</p>
+        </div>
+        <div>
+          <p>Page 2</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

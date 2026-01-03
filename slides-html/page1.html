@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Executive Summary</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .slide-container {
+        width: 1280px;
+        height: 720px;
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      .header-bar {
+        background-color: #0f2c58;
+        height: 8px;
+        width: 100%;
+      }
+      .content-card {
+        transition: all 0.3s ease;
+      }
+      .bullet-point {
+        position: relative;
+        padding-left: 16px;
+        margin-bottom: 12px;
+        line-height: 1.5;
+        color: #374151;
+      }
+      .bullet-point::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: #0f2c58;
+        font-weight: bold;
+      }
+      .decision-highlight {
+        background-color: #f0f7ff;
+        border: 1px solid #bfdbfe;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <!-- Top Decorator -->
+      <div class="header-bar"></div>
+      <!-- Header Section -->
+      <div class="px-12 pt-10 pb-6">
+        <h1
+          class="font-serif text-3xl text-gray-900 font-semibold leading-tight pr-16"
+          style="font-family: 'Lora', serif; color: #0f2c58"
+        >
+          Fuel Shock Has Exposed Structural Fragility — Structural Redesign Is
+          the Only Sustainable Path
+        </h1>
+        <div class="flex items-center mt-4 space-x-2">
+          <span
+            class="px-3 py-1 bg-gray-100 text-gray-600 text-xs font-bold uppercase tracking-wider rounded"
+            >Executive Summary</span
+          >
+          <span class="text-gray-400 text-sm">|</span>
+          <p class="text-gray-500 text-sm italic">
+            Strategic synthesis for leadership review
+          </p>
+        </div>
+      </div>
+      <!-- Main Content Grid -->
+      <div class="flex-1 px-12 pb-12 grid grid-cols-4 gap-6">
+        <!-- Block 1: Situation -->
+        <div
+          class="content-card flex flex-col bg-white border-t-4 border-gray-300 p-6 shadow-sm"
+        >
+          <div class="flex items-center mb-4 text-gray-500">
+            <i class="fas fa-chart-line text-xl mr-3"></i>
+            <h2 class="text-sm font-bold uppercase tracking-widest">
+              Situation
+            </h2>
+          </div>
+          <div class="flex-1">
+            <p class="bullet-point text-sm">
+              In FY25, sharp
+              <span class="font-semibold text-gray-900"
+                >ATF price increases</span
+              >
+              disrupted route economics across the network.
+            </p>
+            <p class="bullet-point text-sm">
+              ~30–40% of routes now exhibit
+              <span class="font-semibold text-gray-900"
+                >breakeven load factors</span
+              >
+              exceeding realistic regional demand.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-gray-100">
+            <p class="text-xs text-gray-400 font-medium">CONTEXT</p>
+          </div>
+        </div>
+        <!-- Block 2: Key Diagnosis -->
+        <div
+          class="content-card flex flex-col bg-white border-t-4 border-red-500 p-6 shadow-sm bg-red-50"
+        >
+          <div class="flex items-center mb-4 text-red-700">
+            <i class="fas fa-microscope text-xl mr-3"></i>
+            <h2 class="text-sm font-bold uppercase tracking-widest">
+              Key Diagnosis
+            </h2>
+          </div>
+          <div class="flex-1">
+            <p class="bullet-point text-sm text-gray-800">
+              Losses are
+              <span class="font-bold text-red-700">not purely fuel-driven</span
+              >.
+            </p>
+            <p class="bullet-point text-sm text-gray-800">
+              Fuel volatility has revealed
+              <span class="font-semibold">structural weaknesses</span> in
+              fleet–route alignment and cost rigidity.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-red-100">
+            <p class="text-xs text-red-400 font-medium">ROOT CAUSE</p>
+          </div>
+        </div>
+        <!-- Block 3: Strategic Decision -->
+        <div
+          class="content-card flex flex-col decision-highlight border-t-4 border-blue-600 p-6 shadow-md relative overflow-hidden"
+        >
+          <!-- Subtle background icon -->
+          <i
+            class="fas fa-chess-knight absolute -bottom-4 -right-4 text-9xl text-blue-100 opacity-50 z-0 pointer-events-none"
+          ></i>
+          <div class="relative z-10">
+            <div class="flex items-center mb-4 text-blue-800">
+              <i class="fas fa-gavel text-xl mr-3"></i>
+              <h2 class="text-sm font-bold uppercase tracking-widest">
+                Strategic Decision
+              </h2>
+            </div>
+            <div class="flex-1">
+              <p class="bullet-point text-sm text-gray-800">
+                <span class="font-bold text-blue-800"
+                  >Prioritize Structural Operating Model Redesign</span
+                >
+                to reduce long-term fuel sensitivity.
+              </p>
+              <p class="bullet-point text-sm text-gray-800">
+                Use
+                <span class="font-semibold">selective UDAN participation</span>
+                and targeted network optimization as supporting levers, not core
+                strategy.
+              </p>
+            </div>
+            <div class="mt-4 pt-4 border-t border-blue-200">
+              <p class="text-xs text-blue-500 font-medium">RECOMMENDATION</p>
+            </div>
+          </div>
+        </div>
+        <!-- Block 4: Expected Outcome -->
+        <div
+          class="content-card flex flex-col bg-white border-t-4 border-green-500 p-6 shadow-sm"
+        >
+          <div class="flex items-center mb-4 text-green-700">
+            <i class="fas fa-flag-checkered text-xl mr-3"></i>
+            <h2 class="text-sm font-bold uppercase tracking-widest">
+              Expected Outcome
+            </h2>
+          </div>
+          <div class="flex-1">
+            <p class="bullet-point text-sm">
+              Restore
+              <span class="font-semibold text-gray-900"
+                >route-level profitability</span
+              >
+              discipline.
+            </p>
+            <p class="bullet-point text-sm">
+              Reduce
+              <span class="font-semibold text-gray-900">CASK ex-fuel</span>
+              volatility.
+            </p>
+            <p class="bullet-point text-sm">
+              Stabilize
+              <span class="font-semibold text-gray-900">cash burn</span> while
+              preserving regional growth optionality.
+            </p>
+          </div>
+          <div class="mt-4 pt-4 border-t border-gray-100">
+            <p class="text-xs text-green-600 font-medium">IMPACT</p>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <div
+        class="absolute bottom-4 left-12 right-12 flex justify-between items-center text-xs text-gray-400 border-t border-gray-200 pt-3"
+      >
+        <div class="flex items-center">
+          <p>MOHAMMAD SAAD ANSARI</p>
+        </div>
+        <div>
+          <p>Page 1</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

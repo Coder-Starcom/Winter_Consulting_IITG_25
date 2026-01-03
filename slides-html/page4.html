@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Recommended Strategy &amp; Trade-offs</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .slide-container {
+        width: 1280px;
+        /* height: 720px; */
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      .header-bar {
+        background-color: #0f2c58;
+        height: 8px;
+        width: 100%;
+      }
+
+      /* Strategy Card Styles */
+      .strategy-card {
+        background-color: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 6px;
+        padding: 16px;
+        position: relative;
+        height: 100%;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+      }
+      .strategy-card:hover {
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+        border-color: #bfdbfe;
+      }
+
+      .number-badge {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background-color: #0f2c58;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 14px;
+        position: absolute;
+        top: 16px;
+        left: 16px;
+      }
+
+      /* Section Containers */
+      .primary-strategy-section {
+        background-color: #f8fafc;
+        border-radius: 8px;
+        border: 1px solid #e2e8f0;
+      }
+
+      .supporting-section {
+        background-color: #eff6ff;
+        border-radius: 8px;
+        border-left: 4px solid #3b82f6;
+      }
+
+      .tradeoff-section {
+        background-color: #fef2f2;
+        border-radius: 8px;
+        border-left: 4px solid #ef4444;
+      }
+
+      .bullet-point {
+        position: relative;
+        padding-left: 14px;
+        margin-bottom: 6px;
+        line-height: 1.4;
+        color: #4b5563;
+        font-size: 0.85rem;
+      }
+      .bullet-point::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: #9ca3af;
+        font-weight: bold;
+      }
+
+      .tradeoff-bullet {
+        position: relative;
+        padding-left: 20px;
+        margin-bottom: 8px;
+        line-height: 1.4;
+        color: #7f1d1d;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+      .tradeoff-bullet::before {
+        content: "\f00d"; /* FontAwesome times icon */
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        position: absolute;
+        left: 0;
+        color: #ef4444;
+        font-size: 0.8rem;
+        top: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <!-- Top Decorator -->
+      <div class="header-bar"></div>
+      <!-- Header Section -->
+      <div class="px-12 pt-10 pb-4">
+        <h1
+          class="font-serif text-3xl text-gray-900 font-semibold leading-tight pr-16"
+          style="font-family: 'Lora', serif; color: #0f2c58"
+        >
+          Make Structural Redesign the Core — Accept Short-Term Pain for
+          Long-Term Stability
+        </h1>
+        <div class="flex items-center mt-3 space-x-2">
+          <span
+            class="px-3 py-1 bg-gray-100 text-gray-600 text-xs font-bold uppercase tracking-wider rounded"
+            >Recommended Strategy</span
+          >
+          <span class="text-gray-400 text-sm">|</span>
+          <p class="text-gray-500 text-sm italic">
+            Detailed implementation playbook and strategic trade-offs
+          </p>
+        </div>
+      </div>
+      <!-- Main Content -->
+      <div class="flex-1 px-12 pb-10 flex flex-col gap-6">
+        <!-- Top Section: Primary Strategy Playbook -->
+        <div class="primary-strategy-section p-6 flex-grow">
+          <div class="flex items-center mb-6 border-b border-gray-200 pb-3">
+            <i class="fas fa-chess-queen text-blue-800 text-xl mr-3"></i>
+            <h2 class="text-xl font-bold text-gray-800">
+              Primary Strategy: Structural Operating Model Redesign
+            </h2>
+          </div>
+          <div class="grid grid-cols-4 gap-5 h-64">
+            <!-- Card 1 -->
+            <div class="strategy-card">
+              <div class="number-badge">1</div>
+              <div class="pl-10 mb-3">
+                <h3
+                  class="font-bold text-gray-900 text-sm uppercase tracking-wide"
+                >
+                  Fleet–Route<br />Right-Sizing
+                </h3>
+              </div>
+              <div class="mt-4">
+                <p class="bullet-point">
+                  Align aircraft gauge to realistic regional demand
+                </p>
+                <p class="bullet-point">
+                  Redeploy or retire fuel-inefficient aircraft
+                </p>
+                <p class="bullet-point">
+                  Lower breakeven load factors structurally
+                </p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="strategy-card">
+              <div class="number-badge">2</div>
+              <div class="pl-10 mb-3">
+                <h3
+                  class="font-bold text-gray-900 text-sm uppercase tracking-wide"
+                >
+                  Route Portfolio<br />Reset
+                </h3>
+              </div>
+              <div class="mt-4">
+                <p class="bullet-point">
+                  Categorize routes into: Core profitable, Strategic (UDAN),
+                  Structurally unviable
+                </p>
+                <p class="bullet-point">
+                  Introduce predefined route exit triggers
+                </p>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="strategy-card">
+              <div class="number-badge">3</div>
+              <div class="pl-10 mb-3">
+                <h3
+                  class="font-bold text-gray-900 text-sm uppercase tracking-wide"
+                >
+                  Cost Base<br />Re-engineering
+                </h3>
+              </div>
+              <div class="mt-4">
+                <p class="bullet-point">
+                  Renegotiate lease terms where feasible
+                </p>
+                <p class="bullet-point">
+                  Improve crew utilization productivity
+                </p>
+                <p class="bullet-point">
+                  Optimize airport and ground handling contracts
+                </p>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="strategy-card">
+              <div class="number-badge">4</div>
+              <div class="pl-10 mb-3">
+                <h3
+                  class="font-bold text-gray-900 text-sm uppercase tracking-wide"
+                >
+                  Fuel Risk<br />Framework
+                </h3>
+              </div>
+              <div class="mt-4">
+                <p class="bullet-point">Selective, corridor-based hedging</p>
+                <p class="bullet-point">Avoid speculative exposure</p>
+                <p class="bullet-point">
+                  Focus on downside protection, not fuel price calls
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Bottom Section: Split Layout -->
+        <div class="grid grid-cols-2 gap-6 h-48">
+          <!-- Supporting Levers -->
+          <div class="supporting-section p-5 relative overflow-hidden">
+            <div class="flex items-center mb-3">
+              <div
+                class="bg-blue-100 text-blue-600 rounded-full w-8 h-8 flex items-center justify-center mr-3"
+              >
+                <i class="fas fa-layer-group text-sm"></i>
+              </div>
+              <h3 class="font-bold text-gray-800 text-lg">
+                Supporting Levers
+                <span class="text-sm font-normal text-gray-500 ml-2"
+                  >(Explicitly Secondary)</span
+                >
+              </h3>
+            </div>
+            <div class="pl-2">
+              <div class="flex items-start mb-3">
+                <i class="fas fa-check text-green-500 mt-1 mr-3 text-sm"></i>
+                <p class="text-sm text-gray-700 leading-snug">
+                  <span class="font-bold text-gray-900"
+                    >UDAN participation</span
+                  >
+                  used selectively to stabilize cash flows during transition.
+                </p>
+              </div>
+              <div class="flex items-start">
+                <i class="fas fa-check text-green-500 mt-1 mr-3 text-sm"></i>
+                <p class="text-sm text-gray-700 leading-snug">
+                  <span class="font-bold text-gray-900"
+                    >Network optimization &amp; pricing</span
+                  >
+                  applied tactically on strong routes.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Trade-offs -->
+          <div class="tradeoff-section p-5 relative">
+            <div class="flex items-center mb-3">
+              <div
+                class="bg-red-100 text-red-600 rounded-full w-8 h-8 flex items-center justify-center mr-3"
+              >
+                <i class="fas fa-balance-scale-left text-sm"></i>
+              </div>
+              <h3 class="font-bold text-gray-900 text-lg">
+                Explicit Trade-offs Accepted
+              </h3>
+            </div>
+            <div class="pl-2">
+              <p class="tradeoff-bullet">
+                Slower near-term growth to restore economic discipline
+              </p>
+              <p class="tradeoff-bullet">
+                Higher execution complexity over short-term simplicity
+              </p>
+              <p class="tradeoff-bullet">
+                Reduced network breadth in exchange for profitability resilience
+              </p>
+            </div>
+            <!-- Warning Icon Background -->
+            <i
+              class="fas fa-exclamation-triangle absolute bottom-2 right-4 text-8xl text-red-100 opacity-50 pointer-events-none"
+            ></i>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <div
+        class="absolute bottom-4 left-12 right-12 flex justify-between items-center text-xs text-gray-400 border-t border-gray-200 pt-3"
+      >
+        <div class="flex items-center">
+          <p>MOHAMMAD SAAD ANSARI</p>
+        </div>
+        <div>
+          <p>Page 4</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

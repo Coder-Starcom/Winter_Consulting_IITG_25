@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Impact, Metrics &amp; Risks</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Lora:ital,wght@0,500;0,600;1,500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .slide-container {
+        width: 1280px;
+        /* height: 720px; */
+        background-color: white;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      .header-bar {
+        background-color: #0f2c58;
+        height: 8px;
+        width: 100%;
+      }
+
+      /* Timeline Styles */
+      .timeline-step {
+        position: relative;
+        background-color: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 16px;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      .timeline-step:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+        border-color: #bfdbfe;
+      }
+      .step-header {
+        display: flex;
+        align-items: center;
+        margin-bottom: 12px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #f3f4f6;
+      }
+      .step-badge {
+        background-color: #eff6ff;
+        color: #1e40af;
+        font-weight: 700;
+        font-size: 0.75rem;
+        padding: 4px 8px;
+        border-radius: 4px;
+        margin-right: 10px;
+        white-space: nowrap;
+      }
+
+      /* Metric Cards */
+      .metric-card {
+        background-color: #f8fafc;
+        border-left: 4px solid #0f2c58;
+        padding: 14px 20px;
+        display: flex;
+        align-items: center;
+        border-radius: 0 6px 6px 0;
+        margin-bottom: 12px;
+      }
+      .metric-icon-box {
+        width: 48px;
+        height: 48px;
+        background-color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #0f2c58;
+        font-size: 1.25rem;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        margin-right: 16px;
+        flex-shrink: 0;
+      }
+
+      /* Risk Cards */
+      .risk-card {
+        border: 1px solid #fecaca;
+        background-color: #fef2f2;
+        border-radius: 8px;
+        padding: 16px;
+        height: 100%;
+      }
+      .mitigation-box {
+        background-color: white;
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-top: 10px;
+        border: 1px solid #fee2e2;
+      }
+
+      .bullet-point {
+        position: relative;
+        padding-left: 14px;
+        margin-bottom: 4px;
+        line-height: 1.4;
+        color: #4b5563;
+        font-size: 0.85rem;
+      }
+      .bullet-point::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: #9ca3af;
+        font-weight: bold;
+      }
+
+      .section-title {
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #6b7280;
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+      }
+      .section-title::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background-color: #e5e7eb;
+        margin-left: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <!-- Top Decorator -->
+      <div class="header-bar"></div>
+      <!-- Header Section -->
+      <div class="px-12 pt-10 pb-2">
+        <h1
+          class="font-serif text-3xl text-gray-900 font-semibold leading-tight pr-16"
+          style="font-family: 'Lora', serif; color: #0f2c58"
+        >
+          Clear Milestones, Focused Metrics, Managed Risks
+        </h1>
+        <div class="flex items-center mt-3 space-x-2">
+          <span
+            class="px-3 py-1 bg-gray-100 text-gray-600 text-xs font-bold uppercase tracking-wider rounded"
+            >Implementation Roadmap</span
+          >
+          <span class="text-gray-400 text-sm">|</span>
+          <p class="text-gray-500 text-sm italic">
+            Timeline and risk management framework
+          </p>
+        </div>
+      </div>
+      <!-- Main Content -->
+      <div class="flex-1 px-12 pb-10 flex flex-col pt-4">
+        <!-- Section 1: Timeline -->
+        <div class="mb-8">
+          <h3 class="section-title">
+            <i class="fas fa-history mr-2"></i> Expected Impact Timeline
+          </h3>
+          <div class="grid grid-cols-3 gap-6">
+            <!-- Phase 1 -->
+            <div class="timeline-step">
+              <div class="step-header">
+                <span class="step-badge">0–6 MONTHS</span>
+                <span class="text-sm font-bold text-gray-700"
+                  >Stabilization</span
+                >
+              </div>
+              <div class="flex-1">
+                <p class="bullet-point">Network rationalization initiated</p>
+                <p class="bullet-point">Selective UDAN routes onboarded</p>
+                <p class="bullet-point font-medium text-blue-800">
+                  Cash burn stabilization
+                </p>
+              </div>
+              <!-- Connector Arrow -->
+              <div
+                class="absolute -right-4 top-1/2 transform -translate-y-1/2 z-10 text-gray-300"
+              >
+                <i class="fas fa-chevron-right text-xl"></i>
+              </div>
+            </div>
+            <!-- Phase 2 -->
+            <div class="timeline-step">
+              <div class="step-header">
+                <span class="step-badge bg-blue-100 text-blue-800"
+                  >6–18 MONTHS</span
+                >
+                <span class="text-sm font-bold text-gray-700"
+                  >Optimization</span
+                >
+              </div>
+              <div class="flex-1">
+                <p class="bullet-point">Fleet redeployment effects visible</p>
+                <p class="bullet-point">CASK ex-fuel improvement</p>
+                <p class="bullet-point font-medium text-blue-800">
+                  Route-level profitability normalization
+                </p>
+              </div>
+              <!-- Connector Arrow -->
+              <div
+                class="absolute -right-4 top-1/2 transform -translate-y-1/2 z-10 text-gray-300"
+              >
+                <i class="fas fa-chevron-right text-xl"></i>
+              </div>
+            </div>
+            <!-- Phase 3 -->
+            <div class="timeline-step bg-blue-50 border-blue-200">
+              <div class="step-header border-blue-100">
+                <span class="step-badge bg-blue-800 text-white"
+                  >18–24 MONTHS</span
+                >
+                <span class="text-sm font-bold text-gray-700">Resilience</span>
+              </div>
+              <div class="flex-1">
+                <p class="bullet-point font-medium text-gray-900">
+                  Structural resilience to fuel volatility
+                </p>
+                <p class="bullet-point">
+                  Sustainable regional expansion capability
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Lower Section: Split Metrics & Risks -->
+        <div class="flex-1 grid grid-cols-2 gap-10">
+          <!-- Metrics Column -->
+          <div class="flex flex-col">
+            <h3 class="section-title text-green-700">
+              <i class="fas fa-tachometer-alt mr-2"></i> Success Metrics (KPIs)
+            </h3>
+            <div class="flex-1 flex flex-col justify-between">
+              <!-- KPI 1 -->
+              <div class="metric-card">
+                <div class="metric-icon-box">
+                  <i class="fas fa-coins"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-900 text-sm uppercase">
+                    CASK ex-fuel
+                  </h4>
+                  <p class="text-sm text-gray-600 leading-snug">
+                    Measures structural cost competitiveness independent of
+                    market volatility
+                  </p>
+                </div>
+              </div>
+              <!-- KPI 2 -->
+              <div class="metric-card">
+                <div class="metric-icon-box">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-900 text-sm uppercase">
+                    Route-level EBITDA Margin
+                  </h4>
+                  <p class="text-sm text-gray-600 leading-snug">
+                    Enforces strict profitability discipline across the network
+                  </p>
+                </div>
+              </div>
+              <!-- KPI 3 -->
+              <div class="metric-card mb-0">
+                <div class="metric-icon-box">
+                  <i class="fas fa-fire-extinguisher"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-900 text-sm uppercase">
+                    Cash Burn Rate
+                  </h4>
+                  <p class="text-sm text-gray-600 leading-snug">
+                    Critical survival and investor confidence metric during
+                    transition
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Risks Column -->
+          <div class="flex flex-col">
+            <h3 class="section-title text-red-700">
+              <i class="fas fa-shield-alt mr-2"></i> Key Risks &amp; Mitigation
+            </h3>
+            <div class="flex-1 grid grid-rows-2 gap-4">
+              <!-- Risk 1 -->
+              <div class="risk-card">
+                <div class="flex items-center mb-2">
+                  <i
+                    class="fas fa-exclamation-triangle text-red-500 mr-2 text-sm"
+                  ></i>
+                  <h4 class="font-bold text-gray-900 text-sm">
+                    Sustained Fuel Price Volatility
+                  </h4>
+                </div>
+                <div class="mitigation-box">
+                  <p class="text-xs font-bold text-gray-500 uppercase mb-1">
+                    Mitigation Strategy
+                  </p>
+                  <p class="bullet-point">
+                    Selective hedging &amp; flexible capacity deployment
+                  </p>
+                  <p class="bullet-point">Predefined route exit thresholds</p>
+                </div>
+              </div>
+              <!-- Risk 2 -->
+              <div class="risk-card">
+                <div class="flex items-center mb-2">
+                  <i class="fas fa-users-slash text-red-500 mr-2 text-sm"></i>
+                  <h4 class="font-bold text-gray-900 text-sm">
+                    Demand Erosion in Sensitive Markets
+                  </h4>
+                </div>
+                <div class="mitigation-box">
+                  <p class="text-xs font-bold text-gray-500 uppercase mb-1">
+                    Mitigation Strategy
+                  </p>
+                  <p class="bullet-point">
+                    Granular fare segmentation &amp; frequency optimization
+                  </p>
+                  <p class="bullet-point">
+                    Dynamic pricing by time and load profile
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Footer -->
+      <div
+        class="absolute bottom-4 left-12 right-12 flex justify-between items-center text-xs text-gray-400 border-t border-gray-200 pt-3"
+      >
+        <div class="flex items-center">
+          <p>MOHAMMAD SAAD ANSARI</p>
+        </div>
+        <div>
+          <p>Page 5</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
