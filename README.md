@@ -77,12 +77,11 @@ This approach:
 │   └── slide5.png
 │
 ├── 📁 docs
-│   ├── secondary-analysis.md   # Detailed case explanation (README-style)
-│   └── assumptions-notes.md    # Optional: assumptions & rationale
-│
-├── 📄 CONSULTING_PROJECT.pdf   # Original case prompt (if provided)
+│   └── secondary-analysis.md   # Detailed case explanation (README-style)
+|
+├── 📄 CONSULTING_PROJECT.pdf   # Original case prompt
 ├── 📄 README.md                # Project overview (this file)
-└── 📄 LICENSE                  # Optional
+└── 📄 Pitch_Deck.pdf           # The Deliverable (5 Slide Pitch Deck)
 ```
 
 ---
