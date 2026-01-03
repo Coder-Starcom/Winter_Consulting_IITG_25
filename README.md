@@ -2,6 +2,10 @@
 
 > **A strategy consulting capstone analyzing fuel price volatility, structural fragility, and long-term operating model redesign for a regional airline in India.**
 
+Name: Mohammad Saad Ansari<br>
+Case No.: 1
+and other details
+
 ---
 
 ## 📌 Project Overview
@@ -81,6 +85,7 @@ This approach:
 |
 ├── 📄 CONSULTING_PROJECT.pdf   # Original case prompt
 ├── 📄 README.md                # Project overview (this file)
+├── 📄 Contributing.md          # Details of the Author
 └── 📄 Pitch_Deck.pdf           # The Deliverable (5 Slide Pitch Deck)
 ```
 
